@@ -1,5 +1,5 @@
-const CACHE_NAME = 'pr-workout-shell-v14';
-const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE_NAME = 'pr-workout-shell-v15';
+const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png?v=15', './icon-192.png?v=15', './icon-512.png?v=15'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
   self.skipWaiting();
