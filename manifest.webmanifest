@@ -1,16 +1,24 @@
 {
-  "id": ".",
-  "name": "PR Workout",
-  "short_name": "PR Workout",
-  "description": "Generate workouts, track personal records, and review workout history.",
+  "name": "Swole Searching",
+  "short_name": "Swole Searching",
+  "description": "Personal workout and personal-record tracker",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#10120f",
-  "theme_color": "#10120f",
+  "background_color": "#17213a",
+  "theme_color": "#17213a",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
